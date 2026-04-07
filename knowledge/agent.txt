@@ -1,0 +1,2 @@
+createAgent 可以把模型、工具、系统提示词、结构化输出整合到一起。
+如果配置了 responseFormat，结构化结果通常在 response.structuredResponse 中。
